@@ -4,12 +4,11 @@ A Moroccan recipe website: 39 recipes in Arabic, Darija, French and English, wit
 
 It is a static site. `index.html` holds the whole page and `img/` holds the photos, so there is nothing to build.
 
-## Deploy on Vercel
+## Hosting
 
-1. Go to https://vercel.com/new and import this repository.
-2. Leave Framework Preset on "Other" and select Deploy.
+The site is hosted with GitHub Pages from the `main` branch, root folder: https://bvie2971-ship-it.github.io/sofra-maghribia/
 
-Every push to the main branch then updates the site.
+Every push to `main` updates it.
 
 ## Photos
 
